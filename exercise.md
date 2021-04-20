@@ -2,7 +2,9 @@
 
 The crawler shortens a link and we have not seen it before and a job gets pushed into a SimpleQueue on info-01.ec2.bitly.net.
 
-QueueReaders are set up on info-07 through info-12 to consume info-01's queue and fire off crawl events from a tornado app. The crawler grabs metadata from the page and stores the data in MongoDB instances on info-01 through info-06. The application handles sharding of the MongoDB instances and they are totally stand alone. Memcache sits in front of the MongoDB instances on info-01 through info-06 servers
+QueueReaders on server groups info-07 through info-12 consume <what>? on info-01's queue and fire off crawl events from a tornado app. The crawler grabs metadata from the page and stores the data in MongoDB instances on server groups info-01 through info-06.
+
+The application handles sharding of the MongoDB instances and they are totally stand alone. Memcache sits in front of the MongoDB instances on info-01 through info-06 servers
 
 
 After install.sh is run, 
