@@ -9,8 +9,9 @@ After install.sh is run,
 
 To start and run a queue reader:
 
-:::bash
+```bash
 fab ec2:info-?? setup_daemontools:queuereader_info_api,environment=gc4
+```
 
 ## Reference
 
